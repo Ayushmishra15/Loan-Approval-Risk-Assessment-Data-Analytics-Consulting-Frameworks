@@ -1,0 +1,2 @@
+# Loan-Approval-Risk-Assessment-Data-Analytics-Consulting-Frameworks
+This repository contains a complete risk management assessment of the loan approval process using a dataset of 100 borrowers. The project combines data analytics (Excel, Pivot Tables, Risk Index, Loan-to-Value, Credit Score Bands) with consulting frameworks(COSO, Basel III, RBI guidelines) to identify, assess, and recommend controls for credit risk
